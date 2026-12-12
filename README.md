@@ -1,5 +1,4 @@
 <div align="center">
-  <img src="./assets/og-image-rounded.svg" alt="Thomas Nascimento | Full Stack Developer" width="100%" />
 
   <h3>Thomas Nascimento · Full Stack Developer</h3>
   <p>SaaS, APIs e produtos web · Inoltra Tech · São Paulo, BR</p>
