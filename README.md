@@ -15,55 +15,113 @@
 
 ---
 
-## Sobre
+## Sobre mim
 
 Passei 5 anos no chão de loja entendendo a operação na prática. Hoje construo os sistemas que fazem o negócio rodar.
 
-Atuo como **Desenvolvedor Full Stack na Inoltra Tech**, construindo plataforma SaaS multi-tenant com **Python/FastAPI, Next.js e PostgreSQL**. Paralelamente, somo **17 projetos entregues** como freelancer, incluindo APIs, micro-SaaS e aplicações web com pagamentos.
+Atualmente desenvolvo plataformas SaaS multi-tenant na **Inoltra Tech**, com Python, FastAPI, Next.js e PostgreSQL.
 
-<img src="./assets/profile-summary.svg" width="720" alt="Full Stack SaaS e APIs; 17 projetos entregues; multi-tenant, RBAC e pagamentos; Engenharia de Software; arquitetura simples e PR pequeno." />
+<img src="./assets/profile-summary.svg" width="100%" alt="Full Stack · 17 projetos entregues · Multi-tenant, RBAC e pagamentos · Engenharia de Software" />
 
-## Stack principal
+## Projetos selecionados
 
-**Front-end** · TypeScript, React, Next.js, Tailwind
+<details open>
+<summary><b>01 · Open source</b> — 3 projetos públicos</summary>
+<br />
 
-<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind" alt="Front-end" />
+<a href="https://github.com/devthomaseduardo/request-manager"><img src="./assets/project-1.svg" width="100%" alt="Request Manager — API REST com RBAC" /></a>
 
-**Back-end** · Node.js, Express, Python, FastAPI
+<a href="https://github.com/devthomaseduardo/auditor-contatos-web"><img src="./assets/project-2.svg" width="100%" alt="Auditor de Contatos Web — API de contatos públicos" /></a>
 
-<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Back-end" />
+<a href="https://github.com/devthomaseduardo/onion-platform"><img src="./assets/project-3.svg" width="100%" alt="Onion Platform — API na rede Tor" /></a>
 
-**Dados e infraestrutura** · PostgreSQL, MongoDB, Prisma, Docker, Linux, AWS, Vercel, GitHub Actions
+</details>
 
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma,docker,linux,aws,vercel,githubactions" alt="Dados e infraestrutura" />
+<details>
+<summary><b>02 · Produtos próprios</b> — 4 projetos</summary>
+<br />
 
+**Faro** — Busca e alertas de licitações de obras com dados públicos do PNCP. `TypeScript`
 
-## Projetos em destaque
+**Sobra** — Finanças pessoais offline-first, contas compartilhadas e plano de quitação de dívidas. `JavaScript` · `PWA`
 
-<a href="https://github.com/devthomaseduardo/request-manager"><img src="./assets/project-1.svg" width="720" alt="Request Manager — API REST com RBAC" /></a>
+**Relay** — Orquestração local de agentes de IA, contexto compartilhado, memória persistente e auditoria. `JavaScript`
 
-<a href="https://github.com/devthomaseduardo/auditor-contatos-web"><img src="./assets/project-2.svg" width="720" alt="Auditor de Contatos Web — API de contatos públicos" /></a>
+**Audit Monster** — CLI de auditoria de UI, acessibilidade, segurança e higiene de código. `Node.js` · `JavaScript`
 
-<a href="https://github.com/devthomaseduardo/onion-platform"><img src="./assets/project-3.svg" width="720" alt="Onion Platform — API na rede Tor" /></a>
+</details>
 
-## Projetos privados e comerciais
+<details>
+<summary><b>03 · Projetos comerciais</b> — Portfólio e clientes</summary>
+<br />
 
-<sub>Código fechado (produtos próprios e de clientes). Demonstração sob pedido.</sub>
+**[thomaseduardo.com.br](https://thomaseduardo.com.br)** — Portfólio profissional. `Next.js` · `TypeScript` · `Tailwind`
 
-<img src="./assets/projects-grid.svg" width="720" alt="Faro — licitações; Sobra — finanças offline; Relay — agentes de IA; Audit Monster — auditoria de código; portfólio profissional; cinco landing pages comerciais." />
+**Landing pages comerciais** — 5 páginas entregues para clientes, com checkout, DNS customizado e analytics. `Next.js` · `React` · `TypeScript`
 
-[Visitar portfólio profissional](https://thomaseduardo.com.br)
+<sub>Produtos de código fechado: demonstração sob pedido.</sub>
 
-## Formação & Certificações
+</details>
+
+## Stack & experiência
+
+<details>
+<summary><b>Front-end</b></summary>
+<br />
+
+<img src="https://skillicons.dev/icons?i=ts,react,nextjs,tailwind" alt="TypeScript · React · Next.js · Tailwind" />
+
+TypeScript · React · Next.js · Tailwind
+
+</details>
+
+<details>
+<summary><b>Back-end & APIs</b></summary>
+<br />
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,python,fastapi" alt="Node.js · Express · Python · FastAPI" />
+
+Node.js · Express · Python · FastAPI
+
+</details>
+
+<details>
+<summary><b>Dados</b></summary>
+<br />
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,prisma" alt="PostgreSQL · MongoDB · Prisma" />
+
+PostgreSQL · MongoDB · Prisma
+
+</details>
+
+<details>
+<summary><b>Infraestrutura & DevOps</b></summary>
+<br />
+
+<img src="https://skillicons.dev/icons?i=docker,linux,aws,vercel,githubactions" alt="Docker · Linux · AWS · Vercel · GitHub Actions" />
+
+Docker · Linux · AWS · Vercel · GitHub Actions
+
+</details>
+
+<details>
+<summary><b>Formação & certificações</b></summary>
+<br />
 
 - **Bacharelado em Engenharia de Software** · Em andamento
+- **AWS re/Start Graduate** · Amazon Web Services
+- **API REST** · Ada Tech
+- **User Experience Essentials** · FIAP
 
+</details>
 
-- **AWS re/Start Graduate**: Amazon Web Services
-- **API REST**: Ada
-- **User Experience Essentials**: FIAP
+---
 
-## Contato
-
-Aberto a oportunidades como **Desenvolvedor Full Stack**.
-[thomaseduardo.com.br](https://thomaseduardo.com.br) · [LinkedIn](https://linkedin.com/in/devthomasnascimento) · [contato@thomaseduardo.com.br](mailto:contato@thomaseduardo.com.br)
+<div align="center">
+  <b>Arquitetura simples. PR pequeno. Software sem manual.</b>
+  <br /><br />
+  <sub>Aberto a oportunidades como Desenvolvedor Full Stack.</sub>
+  <br />
+  <a href="https://thomaseduardo.com.br">Portfólio</a> · <a href="https://linkedin.com/in/devthomasnascimento">LinkedIn</a> · <a href="mailto:contato@thomaseduardo.com.br">Contato</a>
+</div>
