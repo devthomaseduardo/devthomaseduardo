@@ -23,9 +23,85 @@ Atualmente desenvolvo plataformas SaaS multi-tenant na **Inoltra Tech**, com Pyt
 
 <img src="./assets/profile-summary.svg" width="100%" alt="Full Stack · 17 projetos entregues · Multi-tenant, RBAC e pagamentos · Engenharia de Software" />
 
-## Projetos selecionados
+## Produtos em destaque
 
-<details open>
+Conheça os produtos sem precisar acessar o código-fonte. Demonstrações públicas quando disponíveis; apresentações técnicas mediante solicitação.
+
+<details>
+<summary><b>Relay</b> · IDE local & orquestração multi-IA</summary>
+<br />
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Relay&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Relay."><img src="./assets/featured-1.svg" width="100%" alt="Relay — IDE local & orquestração multi-IA" /></a>
+
+Planejamento com aprovação, edição real, revisão paralela e IDE integrada.
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Relay&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Relay.">Solicitar demonstração ou apresentação técnica</a>
+
+</details>
+
+<details>
+<summary><b>Lavra</b> · Workspace de documentos profissionais</summary>
+<br />
+
+<a href="https://paper-contracts-pied.vercel.app"><img src="./assets/featured-2.svg" width="100%" alt="Lavra — Workspace de documentos profissionais" /></a>
+
+Criação de minutas, propostas e contratos com prévia A4 e exportação PDF.
+
+[Explorar demonstração](https://paper-contracts-pied.vercel.app) · <a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Lavra&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Lavra.">Solicitar demonstração ou apresentação técnica</a>
+
+</details>
+
+<details>
+<summary><b>Átrio</b> · Atendimento multiempresa via WhatsApp</summary>
+<br />
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20%C3%81trio&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20%C3%81trio."><img src="./assets/featured-3.svg" width="100%" alt="Átrio — Atendimento multiempresa via WhatsApp" /></a>
+
+Bot de menu, transferência para humano, filas e painel em tempo real.
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20%C3%81trio&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20%C3%81trio.">Solicitar demonstração ou apresentação técnica</a>
+
+</details>
+
+<details>
+<summary><b>TERON</b> · Plataforma B2B para agências</summary>
+<br />
+
+<a href="https://teron-api.vercel.app"><img src="./assets/featured-4.svg" width="100%" alt="TERON — Plataforma B2B para agências" /></a>
+
+Diagnóstico, propostas, projetos, portal do cliente e pagamentos.
+
+[Explorar demonstração](https://teron-api.vercel.app) · <a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20TERON&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20TERON.">Solicitar demonstração ou apresentação técnica</a>
+
+</details>
+
+<details>
+<summary><b>Audit Monster</b> · Auditoria automatizada de código</summary>
+<br />
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Audit%20Monster&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Audit%20Monster."><img src="./assets/featured-5.svg" width="100%" alt="Audit Monster — Auditoria automatizada de código" /></a>
+
+Auditoria de UI, acessibilidade, segurança e revisão de diffs.
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Audit%20Monster&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Audit%20Monster.">Solicitar demonstração ou apresentação técnica</a>
+
+</details>
+
+<details>
+<summary><b>Faro</b> · Inteligência de licitações de obras</summary>
+<br />
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Faro&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Faro."><img src="./assets/featured-6.svg" width="100%" alt="Faro — Inteligência de licitações de obras" /></a>
+
+Coleta e organização de dados públicos do PNCP; em desenvolvimento.
+
+<a href="mailto:contato@thomaseduardo.com.br?subject=Solicita%C3%A7%C3%A3o%20de%20demonstra%C3%A7%C3%A3o%20%E2%80%94%20Faro&amp;body=Ol%C3%A1%2C%20Thomas!%20Gostaria%20de%20conhecer%20o%20projeto%20Faro.">Solicitar demonstração ou apresentação técnica</a>
+
+</details>
+
+## Outros projetos
+
+<details>
 <summary><b>01 · Open source</b> — 3 projetos públicos</summary>
 <br />
 
