@@ -1,7 +1,7 @@
 <div align="center">
 
   <h1>Full Stack Developer</h1>
-  <p>Transformo problemas reais em software.<br /><b>Produtos web · APIs · SaaS</b><br /><sub>São Paulo, BR · Engenharia de Software</sub></p>
+  <p>Transformo problemas reais em software. &nbsp;·&nbsp; <b>Produtos web · APIs · SaaS</b> &nbsp;·&nbsp; São Paulo, BR · Engenharia de Software</p>
   <a href="https://thomaseduardo.com.br"><img src="https://img.shields.io/badge/Portfólio-8B5CF6?style=flat-square&amp;logo=firefoxbrowser&amp;logoColor=white" alt="Portfólio" /></a>
   <a href="https://linkedin.com/in/devthomasnascimento"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:contato@thomaseduardo.com.br"><img src="https://img.shields.io/badge/E--mail-EA4335?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="E-mail" /></a>
